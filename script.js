@@ -5,8 +5,14 @@ const SUPABASE_KEY = "sb_publishable_wz_TWapdjOvHrjp3-7FyQg_2xjUyw2K";
 
 const db = window.supabase.createClient(
   SUPABASE_URL,
-  SUPABASE_KEY
+  SUPABASE_KEY,
+  {
+    auth: {
+      storageKey: "zhufuyu-independent-auth"
+    }
+  }
 );
+
 
 const form = document.getElementById("wishForm");
 const nickname = document.getElementById("nickname");
