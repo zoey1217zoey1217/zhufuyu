@@ -1,0 +1,422 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Noto Sans SC", sans-serif;
+  color: #315B63;
+  background:
+    radial-gradient(ellipse at 15% 15%, #ffffff 0%, transparent 40%),
+    radial-gradient(ellipse at 85% 80%, #c9f8f2 0%, transparent 45%),
+    linear-gradient(135deg, #effffd, #d5fffa, #eafcff);
+  overflow-x: hidden;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 35px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.brand {
+  font-family: "DM Serif Display", serif;
+  font-size: 25px;
+  letter-spacing: 5px;
+  color: #4b9995;
+}
+
+.brand-subtitle {
+  margin-top: 7px;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #86aaa9;
+}
+
+.wish-card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  padding: 55px 45px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255,255,255,0.95);
+  border-radius: 22px;
+  box-shadow: 0 20px 60px rgba(80, 153, 145, 0.10);
+  text-align: center;
+  backdrop-filter: blur(15px);
+}
+
+.small-star {
+  font-size: 27px;
+  color: #70cfc5;
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  font-family: "DM Serif Display", serif;
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #75bcb5;
+}
+
+h1 {
+  margin-top: 22px;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 4px;
+  color: #315B63;
+}
+
+.description {
+  margin: 18px 0 38px;
+  font-size: 13px;
+  line-height: 2.2;
+  color: #829e9d;
+  font-weight: 300;
+}
+
+.form-group {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 11px;
+  font-size: 13px;
+  color: #547b7d;
+}
+
+label span {
+  color: #a6c1be;
+  font-size: 11px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #e0f0ed;
+  border-radius: 12px;
+  outline: none;
+  background: #f9fefd;
+  color: #315B63;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #8edbd1;
+  box-shadow: 0 0 0 3px rgba(142, 219, 209, 0.12);
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #b6ccca;
+}
+
+.word-count {
+  text-align: right;
+  font-size: 10px;
+  color: #a6c1be;
+  margin-top: 7px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #a5e9df, #76d3ca);
+  color: #315b63;
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 22px rgba(89, 190, 177, 0.22);
+}
+
+button span {
+  margin-left: 8px;
+}
+
+.success-message {
+  margin-top: 25px;
+  padding: 25px 10px 0;
+  animation: appear 0.8s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+.success-star {
+  font-size: 55px;
+  color: #65d8cb;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+.success-message h2 {
+  margin: 15px 0;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.success-message p {
+  font-size: 13px;
+  color: #7d9d9a;
+  line-height: 2;
+}
+
+.success-message .review-note {
+  margin-top: 12px;
+  font-size: 11px;
+}
+
+footer {
+  margin-top: 35px;
+  text-align: center;
+  font-family: "DM Serif Display", serif;
+  font-size: 10px;
+  line-height: 2.5;
+  letter-spacing: 2px;
+  color: #8aafaa;
+}
+
+.background-stars span {
+  position: fixed;
+  color: rgba(83, 190, 177, 0.35);
+  animation: float 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.background-stars span:nth-child(1) {
+  top: 18%;
+  left: 12%;
+}
+
+.background-stars span:nth-child(2) {
+  top: 35%;
+  right: 12%;
+}
+
+.background-stars span:nth-child(3) {
+  top: 70%;
+  left: 8%;
+}
+
+.background-stars span:nth-child(4) {
+  top: 80%;
+  right: 15%;
+}
+
+.background-stars span:nth-child(5) {
+  top: 12%;
+  right: 25%;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes glow {
+  from {
+    opacity: 0.5;
+    transform: scale(0.9);
+    text-shadow: 0 0 5px #8ee9dc;
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.15);
+    text-shadow: 0 0 25px #65d8cb;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 550px) {
+  .wish-card {
+    padding: 40px 23px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+}
+/* ===== MINT SEA 管理员后台 ===== */
+
+#dashboard {
+  margin-top: 35px;
+  text-align: left;
+}
+
+#dashboard h2 {
+  color: #315B63;
+  font-family: 'DM Serif Display', serif;
+  font-size: 24px;
+  font-weight: normal;
+  margin: 35px 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #D5FFFA;
+}
+
+.admin-wish {
+  background: rgba(239, 255, 253, 0.85);
+  border: 1px solid #D5FFFA;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 5px 20px rgba(77, 180, 170, 0.06);
+}
+
+.admin-wish p {
+  color: #315B63;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.admin-wish p:first-child {
+  font-size: 13px;
+  color: #6C9999;
+}
+
+.admin-wish small {
+  display: block;
+  color: #91B8B5;
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+.admin-wish button {
+  width: auto;
+  min-width: 82px;
+  padding: 11px 18px;
+  margin: 16px 8px 0 0;
+  border-radius: 30px;
+  background: #EFFFFD;
+  color: #315B63;
+  border: 1px solid #D5FFFA;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.admin-wish button:hover {
+  background: #D5FFFA;
+  transform: translateY(-2px);
+}
+
+#logoutBtn {
+  margin-top: 30px;
+  background: transparent;
+  color: #6C9999;
+  border: 1px solid #A7EDE7;
+  border-radius: 30px;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+#loginError {
+  color: #C46B78;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+#pendingList,
+#approvedList {
+  color: #6C9999;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .admin-wish {
+    padding: 16px;
+  }
+
+  .admin-wish button {
+    margin-top: 12px;
+  }
+}
+/* 低调的管理员入口 */
+.admin-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: #91B8B5;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  opacity: 0.65;
+  transition: opacity 0.3s ease;
+}
+
+.admin-link:hover {
+  opacity: 1;
+  color: #315B63;
+}
+
+/* 三种管理员操作按钮 */
+
+.admin-wish .approve-btn {
+  background: #D5FFFA;
+  border-color: #A7EDE7;
+  color: #315B63;
+}
+
+.admin-wish .approve-btn:hover {
+  background: #A7EDE7;
+}
+
+.admin-wish .reject-btn {
+  background: #FFF0F2;
+  border-color: #F3CED5;
+  color: #A45F70;
+}
+
+.admin-wish .reject-btn:hover {
+  background: #FBE0E5;
+}
+
+.admin-wish .delete-btn {
+  background: #F5F6F6;
+  border-color: #E1E5E5;
+  color: #7B8989;
+}
+
+.admin-wish .delete-btn:hover {
+  background: #E8ECEC;
+}

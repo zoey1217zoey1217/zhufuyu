@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | MINT SEA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page">
+    <header class="header">
+      <p class="brand">MINT SEA</p>
+      <p class="brand-subtitle">PRIVATE ADMIN</p>
+    </header>
+
+    <section class="wish-card">
+      <p class="eyebrow">ADMIN ACCESS</p>
+      <h1>管理员后台</h1>
+      <p class="description">登录后可以审核和管理收到的生日祝福。</p>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">管理员邮箱</label>
+          <input type="email" id="email" required placeholder="输入管理员邮箱">
+        </div>
+
+        <div class="form-group">
+          <label for="password">管理员密码</label>
+          <input type="password" id="password" required placeholder="输入管理员密码">
+        </div>
+
+        <button type="submit" id="loginBtn">登录后台 ✧</button>
+        <p id="loginError"></p>
+      </form>
+
+      <div id="dashboard" class="hidden">
+        <h2>待审核祝福</h2>
+        <div id="pendingList">正在加载……</div>
+
+        <h2>已通过的祝福</h2>
+        <div id="approvedList">正在加载……</div>
+	
+	<h2>已拒绝的祝福</h2>
+	<div id="rejectedList">正在加载……</div>	
+        
+	<button type="button" id="logoutBtn">退出登录</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>EVERY WISH IS A LITTLE STAR</p>
+      <p>✧ MINT SEA · PRIVATE ADMIN ✧</p>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A LITTLE WISH | Birthday Wishes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="background-stars">
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+  </div>
+
+  <main class="page">
+
+    <header class="header">
+      <p class="brand">MINT SEA</p>
+      <p class="brand-subtitle">A BIRTHDAY SECRET</p>
+    </header>
+
+    <section class="wish-card">
+
+      <div class="small-star">✧</div>
+
+      <p class="eyebrow">A LITTLE WISH</p>
+
+      <h1>留下一份<br>生日祝福</h1>
+
+      <p class="description">
+        每一份祝福，都是一颗闪闪发光的小星星。<br>
+        写下你想说的话，让它成为生日的一部分。
+      </p>
+
+      <form id="wishForm">
+
+        <div class="form-group">
+          <label for="nickname">你的昵称 <span>（选填）</span></label>
+          <input
+            type="text"
+            id="nickname"
+            placeholder="可以留下你的名字，也可以匿名"
+            maxlength="30"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="message">生日祝福 <span>（必填）</span></label>
+          <textarea
+            id="message"
+            placeholder="在这里写下你的祝福……"
+            maxlength="300"
+            required
+          ></textarea>
+          <div class="word-count"><span id="count">0</span> / 300</div>
+        </div>
+
+        <button type="submit" id="submitBtn">
+          送出我的祝福 <span>✧</span>
+        </button>
+
+      </form>
+
+      <div id="successMessage" class="success-message hidden">
+        <div class="success-star">✦</div>
+        <h2>一颗星星亮起来了</h2>
+        <p>谢谢你的祝福！</p>
+        <p class="review-note">你的祝福已经提交，等待审核通过后就会出现在生日蛋糕上。</p>
+      </div>
+
+    </section>
+
+    <footer>
+      <p>EVERY WISH IS A LITTLE STAR</p>
+      <p>✧ MINT SEA · MADE WITH WISHES ✧</p>
+      <a href="admin.html" class="admin-link">管理员入口</a>
+    </footer>
+
+  </main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
